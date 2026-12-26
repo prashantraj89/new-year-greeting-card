@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Create and share a beautiful personalized New Year 2027 greeting card with an animated surprise.">
+<meta name="theme-color" content="#35205c">
+<meta property="og:title" content="A Special New Year 2027 Surprise">
+<meta property="og:description" content="Open your personalized New Year greeting and share the surprise.">
+<meta property="og:type" content="website">
+<title>Happy New Year 2027 | A Special Surprise</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #120b2e, #35205c, #8e477b);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    overflow-x: hidden;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#ffd700 1px, transparent 1px);
+    background-size: 70px 70px, 110px 110px;
+    opacity: 0.4;
+}
+
+.card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    animation: fadeIn 1s ease;
+}
+
+.tag {
+    color: #ffd77d;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 52px);
+    color: #ffe5a0;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    color: #f5e8ff;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    color: #ffd77d;
+    margin: 18px 0 8px;
+    font-weight: 600;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(255,255,255,0.95);
+    color: #292039;
+    font-size: 16px;
+    outline: none;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    border-color: #ffd77d;
+    box-shadow: 0 0 12px rgba(255,215,125,0.4);
+}
+
+button {
+    display: inline-block;
+    padding: 14px 24px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ffe6a0, #e8a6d8);
+    color: #321c45;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 25px rgba(255,215,125,0.35);
+}
+
+button:disabled {
+    cursor: default;
+    opacity: 0.75;
+}
+
+.gift-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 95px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.gift {
+    font-size: 64px;
+    line-height: 1;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,0.25));
+    transform-origin: center;
+    transition: transform 1s ease, opacity 0.5s ease;
+}
+
+#message {
+    display: none;
+    margin-top: 30px;
+    padding-top: 8px;
+    animation: fadeIn 0.8s ease both;
+}
+
+#message h2 {
+    color: #ffe5a0;
+    margin: 18px 0 10px;
+    font-size: 27px;
+}
+
+#message p {
+    color: white;
+    line-height: 1.8;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+#personal {
+    white-space: pre-wrap;
+    text-align: left;
+    background: rgba(255,255,255,0.10);
+    border-left: 3px solid #ffd77d;
+    border-radius: 8px;
+    padding: 13px 15px;
+    margin: 16px 0;
+}
+
+.footer {
+    margin-top: 12px;
+    color: #f5e8ff;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    .card {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    #message h2 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="stars" aria-hidden="true"></div>
+
+<main class="card">
+    <div class="tag">A SPECIAL SURPRISE FOR YOU</div>
+
+    <h1>Happy New Year<br>2027 ✨</h1>
+
+    <p class="subtitle">
+        A new beginning, new dreams<br>
+        and beautiful memories await!
+    </p>
+
+    <div style="margin:25px 0; text-align:left;">
+        <label for="senderName">Your Name</label>
+        <input id="senderName" type="text" placeholder="Enter your name"
+               autocomplete="name">
+
+        <label for="receiverName">Recipient Name</label>
+        <input id="receiverName" type="text" placeholder="Who is this card for?">
+
+        <label for="customMessage">Your Special Message</label>
+        <textarea id="customMessage" placeholder="Write your wishes..."></textarea>
+    </div>
+
+    <div class="gift-area" id="giftArea" role="button" tabindex="0"
+         aria-label="Open your surprise" onclick="openGift()"
+         onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openGift();}">
+        <div class="gift" id="gift" aria-hidden="true">🎁</div>
+    </div>
+
+    <button id="openBtn" type="button" onclick="openGift()">
+        OPEN YOUR SURPRISE 🎁
+    </button>
+
+    <section id="message" aria-live="polite">
+        <h2>Cheers to New Beginnings!</h2>
+
+        <p>
+            May your New Year be filled with
+            happiness, love, good health,
+            success and countless beautiful moments.
+        </p>
+
+        <p id="personal"></p>
+
+        <p>Wishing you a magical year ahead! ❤️</p>
+
+        <button class="share" type="button" onclick="shareCard()">
+            SHARE THIS CARD 💌
+        </button>
+    </section>
+
+    <div class="footer">Made with Love &amp; Sparkles ✨</div>
+</main>
+
+<script>
+"use strict";
+
+// Read personal details from a shared greeting-card link.
+const params = new URLSearchParams(window.location.search);
+
+const senderInput = document.getElementById("senderName");
+const receiverInput = document.getElementById("receiverName");
+const messageInput = document.getElementById("customMessage");
+const personal = document.getElementById("personal");
+const gift = document.getElementById("gift");
+const messageSection = document.getElementById("message");
+const openButton = document.getElementById("openBtn");
+
+const sharedSender = params.get("from");
+const sharedReceiver = params.get("to");
+const sharedMessage = params.get("msg");
+
+if (sharedSender) senderInput.value = sharedSender;
+if (sharedReceiver) receiverInput.value = sharedReceiver;
+if (sharedMessage) messageInput.value = sharedMessage;
+
+let giftOpened = false;
+
+function openGift() {
+    if (giftOpened) return;
+    giftOpened = true;
+
+    openButton.disabled = true;
+    openButton.textContent = "YOUR SURPRISE IS OPENING... ✨";
+
+    gift.style.transform = "rotate(18deg) scale(1.25)";
+
+    window.setTimeout(() => {
+        gift.style.transform = "scale(0) rotate(25deg)";
+        gift.style.opacity = "0";
+
+        const recipient = receiverInput.value.trim() || "Dear Friend";
+        const sender = senderInput.value.trim() || "Someone Special";
+        const customText = messageInput.value.trim();
+
+        personal.textContent = customText
+            ? `Dear ${recipient},\n\n${customText}\n\nWith love, ${sender} ❤️`
+            : `Dear ${recipient},\n\nWishing you a wonderful year ahead!\n\nWith love, ${sender} ❤️`;
+
+        messageSection.style.display = "block";
+        openButton.textContent = "SURPRISE OPENED ❤️";
+
+        messageSection.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+    }, 800);
+}
+
+function buildShareUrl() {
+    const sender = senderInput.value.trim() || "Someone Special";
+    const receiver = receiverInput.value.trim() || "Dear Friend";
+    const customText = messageInput.value.trim() ||
+        "Wishing you happiness and success!";
+
+    const url = new URL(window.location.href);
+    url.search = new URLSearchParams({
+        from: sender,
+        to: receiver,
+        msg: customText
+    }).toString();
+
+    return url.toString();
+}
+
+async function shareCard() {
+    const shareUrl = buildShareUrl();
+    const sender = senderInput.value.trim() || "Someone Special";
+    const shareText = `🎁 A special New Year greeting from ${sender}! Open your surprise here:`;
+
+    // Use the device/browser share sheet when available.
+    if (navigator.share) {
+        try {
+            await navigator.share({
+                title: "A Special New Year Surprise 🎁",
+                text: shareText,
+                url: shareUrl
+            });
+            return;
+        } catch (error) {
+            // If the user cancels sharing, do not open another window.
+            if (error && error.name === "AbortError") return;
+        }
+    }
+
+    // Copy-link fallback for browsers without native sharing.
+    try {
+        await navigator.clipboard.writeText(shareUrl);
+        alert("Greeting card link copied! Paste it into WhatsApp or any chat.");
+        return;
+    } catch (copyError) {
+        // Clipboard access may be unavailable on restricted pages.
+    }
+
+    // WhatsApp fallback.
+    const whatsappUrl = "https://wa.me/?text=" +
+        encodeURIComponent(`${shareText}\\n\\n${shareUrl}`);
+    const shareWindow = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    if (!shareWindow) {
+        alert("Your browser blocked the share window. Publish the page online first, then copy its public link.");
+    }
+}
+
+console.log("Greeting Card Studio Ready! 🎉");
+</script>
+</body>
+</html>
